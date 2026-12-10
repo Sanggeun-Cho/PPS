@@ -2,3 +2,6 @@
 
 # SSAFY 코테 연습 도구 (로컬 전용)
 ssafyAlgo/
+
+# 디버깅·운영 학습 저장소 (별도 git 저장소)
+troubleMaker/
